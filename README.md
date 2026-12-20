@@ -2,7 +2,6 @@
 
 [![Origin Morocco](https://img.shields.io/badge/Origin-Morocco%20%F0%9F%87%B2%F0%9F%87%A6-050811?style=flat&labelColor=000000&color=C1272D)](https://github.com/swift0xdev)
 [![Web 0xswift.space](https://img.shields.io/badge/Web-0xswift.space-050811?style=flat&labelColor=000000&color=006233)](https://0xswift.space)
-[![Instagram @0xswift.space](https://img.shields.io/badge/IG-@0xswift.space-000?style=flat&logo=instagram&logoColor=white)](https://instagram.com/0xswift.space)
 [![Email](https://img.shields.io/badge/Mail-yassinfaresgb%40gmail.com-000?style=flat&logo=gmail&logoColor=white)](mailto:yassinfaresgb@gmail.com)
 
 **Moroccan systems builder & full-stack developer first. Reverse engineer & security researcher second.**
@@ -57,4 +56,4 @@ Most developers glue thin wrappers onto someone else's SDK and call it engineeri
 
 ---
 
-<sub>`SIGNAL // CLEAR` &nbsp;·&nbsp; Engineered in Morocco 🇲🇦 &nbsp;·&nbsp; [0xswift.space](https://0xswift.space) &nbsp;·&nbsp; [Instagram](https://instagram.com/0xswift.space) &nbsp;·&nbsp; [Email](mailto:yassinfaresgb@gmail.com)</sub>
+<sub>`SIGNAL // CLEAR` &nbsp;·&nbsp; Engineered in Morocco 🇲🇦 &nbsp;·&nbsp; [0xswift.space](https://0xswift.space) &nbsp;·&nbsp; [Email](mailto:yassinfaresgb@gmail.com)</sub>
