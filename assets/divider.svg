@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="img" aria-label="Divider">
+  <defs>
+    <linearGradient id="dl" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#08090c" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#10b981" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#c9a962" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#10b981" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08090c" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes ds { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      .k { transform-origin: 600px 18px; animation: ds 30s linear infinite; }
+      @media (prefers-reduced-motion: reduce) { .k { animation: none; } }
+    </style>
+  </defs>
+  <rect x="60" y="17.2" width="505" height="1.6" rx="0.8" fill="url(#dl)"/>
+  <rect x="635" y="17.2" width="505" height="1.6" rx="0.8" fill="url(#dl)"/>
+  <g class="k">
+    <polygon points="600.0,7.0 601.9,13.4 607.8,10.2 604.6,16.1 611.0,18.0 604.6,19.9 607.8,25.8 601.9,22.6 600.0,29.0 598.1,22.6 592.2,25.8 595.4,19.9 589.0,18.0 595.4,16.1 592.2,10.2 598.1,13.4" fill="none" stroke="#c9a962" stroke-width="1.35"/>
+  </g>
+  <circle cx="600" cy="18" r="2.2" fill="#10b981"/>
+</svg>
